@@ -1,0 +1,11 @@
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.csproj.AssemblyReference.cache
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.Form1.resources
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.Properties.Resources.resources
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.csproj.GenerateResource.cache
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.csproj.CoreCompileInputs.cache
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\bin\Debug\WinContainer.exe.config
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\bin\Debug\WinContainer.exe
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\bin\Debug\WinContainer.pdb
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.exe
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.pdb
+C:\Users\sanya\Desktop\приложения c#\Sharp\Lab2\WinContainer\WinContainer\obj\Debug\WinContainer.exe.config
